@@ -1,0 +1,90 @@
+.justify-content-center {
+    padding: 30px;
+}
+
+.show-card {
+    max-width: 820px;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    box-shadow: 0 25px 55px rgba(17, 24, 39, 0.08);
+}
+
+.show-card .card-body {
+    padding: 1.3rem 1.2rem;
+}
+
+.show-card .card-title {
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+    padding: 10px 20px;
+    color: #1f2937;
+}
+
+.show-img {
+    min-height: 70vh;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.show-listing-container {
+    margin-top: 0.5rem;
+}
+
+.show-card .list-group-item {
+    border-color: rgba(17, 24, 39, 0.06);
+    padding: 0.9rem 1rem;
+    font-weight: 500;
+    color: #4b5563;
+}
+
+.show-card .list-group-item:last-child {
+    color: var(--wanderlust-red);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.show-card .btn {
+    border-radius: 0.8rem;
+}
+
+.review-panel,
+.card.shadow-sm {
+    border-radius: 1rem !important;
+    border: 1px solid rgba(17, 24, 39, 0.06) !important;
+    background: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.04) !important;
+}
+
+.review-panel .btn,
+.card.shadow-sm .btn {
+    border-radius: 0.8rem;
+}
+
+.badge.bg-warning {
+    background: rgba(255, 193, 7, 0.18) !important;
+    color: #8a5d00 !important;
+    border: 1px solid rgba(255, 193, 7, 0.2);
+}
+
+.alert-light {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(17, 24, 39, 0.06);
+    border-radius: 1rem;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+}
+
+.text-warning {
+    color: #ffb703 !important;
+}
+
+@media (max-width: 768px) {
+    .show-img {
+        min-height: 44vh;
+    }
+
+    .justify-content-center {
+        padding: 18px 10px;
+    }
+}

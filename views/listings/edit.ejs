@@ -1,36 +1,119 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Wanderlust</title>
-  </head>
-  <body>
-    <h3>Edit your Listing</h3>
-    <form method="POST" action="/listings/<%= listing._id %>?_method=PUT">
-      <input name="listing[title]" value="<%= listing.title %>" type="text" />
-      <br /><br />
-      <textarea name="listing[description]">
+<% layout('layouts/boilerplate') -%>
+
+<div class="col-8 offset-2 min-vh-100 form-container">
+    <form
+        method="POST"
+        action="/listings/<%= listing._id %>?_method=PUT"
+        enctype="multipart/form-data"
+        class="needs-validation"
+        novalidate>
+        <div class="row mb-3">
+            <label for="title" class="form-label">Title:</label>
+
+            <input
+                value="<%= listing.title %>"
+                placeholder="Enter title"
+                name="listing[title]"
+                type="text"
+                class="form-control"
+                id="title"
+                required />
+
+            <div class="valid-feedback">Looks good!</div>
+
+            <div class="invalid-feedback">Please provide a title.</div>
+        </div>
+
+        <div class="row mb-3">
+            <label for="description" class="form-label"> Description: </label>
+
+            <textarea
+                placeholder="Enter description"
+                name="listing[description]"
+                class="form-control"
+                id="description"
+                required>
 <%= listing.description %></textarea
-      >
-      <br /><br />
-      <input name="listing[image]" value="<%= listing.image %>" type="text" />
-      <br /><br />
-      <input name="listing[price]" value="<%= listing.price %>" type="number" />
-      <br /><br />
-      <input
-        name="listing[country]"
-        value="<%= listing.country %>"
-        type="text"
-      />
-      <br /><br />
-      <input
-        name="listing[location]"
-        value="<%= listing.location %>"
-        type="text"
-      />
-      <br /><br />
-      <button>Edit</button>
+            >
+
+            <div class="invalid-feedback">Please provide a description.</div>
+
+            <div class="valid-feedback">Looks nice!</div>
+        </div>
+
+        <div class="row mb-3">
+            <label for="price" class="form-label">Price:</label>
+
+            <input
+                value="<%= listing.price %>"
+                name="listing[price]"
+                type="number"
+                placeholder="Price ex: 1200"
+                class="form-control"
+                id="price"
+                required />
+
+            <div class="invalid-feedback">Please provide a valid price.</div>
+        </div>
+
+        <div class="row mb-3">
+            <label for="image" class="form-label">Image:</label>
+
+            <img
+                src="<%= listing.image.url %>"
+                alt="Current listing image"
+                class="img-fluid mb-2" />
+            <input
+                type="hidden"
+                name="listing[image][filename]"
+                value="<%= listing.image.filename %>" />
+            <input
+                type="hidden"
+                name="listing[image][url]"
+                value="<%= listing.image.url %>" />
+            <input
+                name="listing[imageFile]"
+                type="file"
+                accept=".jpg,.jpeg,.png,image/jpeg,image/png"
+                class="form-control"
+                id="image" />
+            <div class="form-text">Leave blank to keep the current image.</div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <label for="country" class="form-label"> Country: </label>
+
+                <input
+                    value="<%= listing.country %>"
+                    placeholder="Enter country"
+                    name="listing[country]"
+                    type="text"
+                    class="form-control"
+                    id="country"
+                    required />
+
+                <div class="invalid-feedback">Please provide a country.</div>
+            </div>
+
+            <div class="col-md-8 mb-3">
+                <label for="location" class="form-label"> Location: </label>
+
+                <input
+                    value="<%= listing.location %>"
+                    placeholder="Enter location"
+                    name="listing[location]"
+                    type="text"
+                    class="form-control"
+                    id="location"
+                    required />
+
+                <div class="invalid-feedback">Please provide a location.</div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
     </form>
-  </body>
-</html>
+</div>
+
+<script src="/js/new.js"></script>

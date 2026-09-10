@@ -1,0 +1,58 @@
+.form-container {
+    margin-top: 2rem;
+}
+
+.mb-6 {
+    margin-bottom: 2rem;
+}
+
+.form-container > form,
+.form-container > .auth-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.06);
+}
+
+.form-container h1,
+.form-container h2,
+.form-container h3,
+.form-container .form-title {
+    color: #1f2937;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.form-container .btn {
+    min-width: 140px;
+}
+
+.form-container .form-check {
+    padding-left: 2.1rem;
+}
+
+.form-container .form-check-label {
+    color: #374151;
+    font-weight: 500;
+}
+
+.form-container .form-text,
+.form-container .text-muted {
+    color: #6b7280 !important;
+}
+
+.form-container .valid-feedback {
+    color: #198754;
+}
+
+.form-container .invalid-feedback {
+    color: #dc3545;
+}
+
+@media (max-width: 768px) {
+    .form-container > form,
+    .form-container > .auth-card {
+        padding: 1.25rem;
+    }
+}

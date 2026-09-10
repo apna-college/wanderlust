@@ -1,0 +1,123 @@
+/* =========================
+   Footer
+========================= */
+
+.site-footer {
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.96),
+        rgba(248, 249, 250, 0.96)
+    );
+    border-top: 4px solid #ff5a5f;
+    color: #333333;
+    margin-top: 4rem;
+    box-shadow: 0 -8px 22px rgba(15, 23, 42, 0.03);
+}
+
+.footer-brand {
+    color: #ff5a5f;
+    font-size: 1.9rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -0.04em;
+}
+
+.footer-brand:hover {
+    color: #ff5a5f;
+}
+
+.footer-description {
+    max-width: 320px;
+    color: #666666;
+    line-height: 1.7;
+}
+
+.footer-copyright {
+    color: #888888;
+    font-size: 0.9rem;
+}
+
+.footer-heading {
+    color: #1f2937;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.footer-links li {
+    margin-bottom: 0.7rem;
+}
+
+.footer-links a {
+    color: #666666;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #ff5a5f;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.footer-social-link {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff5a5f 0%, #e94a4f 100%);
+    color: #ffffff;
+    border-radius: 50%;
+    text-decoration: none;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.footer-social-link:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(255, 90, 95, 0.28);
+}
+
+.footer-bottom {
+    border-top: 1px solid #eeeeee;
+    color: #777777;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+.footer-heart {
+    color: #ff5a5f;
+    font-size: 1rem;
+}
+
+.footer-home-link {
+    color: #ff5a5f;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-home-link:hover {
+    color: #ff5a5f;
+    text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+    .site-footer {
+        text-align: center;
+    }
+
+    .footer-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-socials {
+        justify-content: center;
+    }
+}
